@@ -1,6 +1,6 @@
 ## Versioning
 
-Currently the documentation is up-to-date for version 0.2.0 of `datetime-matcher`.
+Currently the documentation is up-to-date for version 0.3.0 of `datetime-matcher`.
 
 ## Contents
 
